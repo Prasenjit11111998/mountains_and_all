@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Nunito:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #FAF5F0;
+  --color-primary: #101211;
+  --color-earth: #3B2414;
+  --color-land: #CED8B3;
+  --color-sky: #CAD3D0;
+  --color-snow: #FAF1E1;
+
+  --font-sans: Nunito, sans-serif;
+  --font-heading: "Bowlby One SC", sans-serif;
+
+  --animate-float: float 6s ease-in-out infinite;
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-primary font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-6 sm:px-8 lg:px-12;
+  }
+}
